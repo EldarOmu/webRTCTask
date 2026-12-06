@@ -1,0 +1,162 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1f2933;
+  background: #f5f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 24px;
+}
+
+.card {
+  display: grid;
+  gap: 14px;
+  max-width: 520px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #dde1e6;
+  border-radius: 8px;
+}
+
+.card p {
+  margin: 0;
+}
+
+.hint {
+  color: #6b7580;
+  font-size: 14px;
+}
+
+.error {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #fdecea;
+  color: #8a1f17;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #2557d6;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1c45ad;
+}
+
+button.secondary {
+  background: #fff;
+  border: 1px solid #c4cad1;
+  color: #1f2933;
+}
+
+button.secondary:hover {
+  background: #eef0f3;
+}
+
+button.danger {
+  background: #c0392b;
+}
+
+button.danger:hover {
+  background: #a02f23;
+}
+
+button:focus-visible {
+  outline: 3px solid #8fb0ff;
+  outline-offset: 2px;
+}
+
+/* ——— Звонок ——— */
+.stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #111827;
+  border-radius: 10px;
+}
+
+.remote {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.local {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 26%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #000;
+  border: 2px solid rgb(255 255 255 / 0.7);
+  border-radius: 8px;
+  transform: scaleX(-1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px 24px 24px;
+  background: rgb(17 24 39 / 0.78);
+  color: #e5e7eb;
+  text-align: center;
+}
+
+.overlay p {
+  max-width: 44ch;
+  margin: 0;
+}
+
+.overlay-error {
+  color: #fca5a5;
+  font-size: 14px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .local {
+    width: 34%;
+  }
+
+  .controls button {
+    flex: 1 1 100%;
+  }
+}
